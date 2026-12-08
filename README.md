@@ -16,7 +16,7 @@ It is a conceptual framework intended to encourage discussion and future investi
 
 ## Contents
 
-- MLERT_Niranjan_Full.pdf
+- MLERT.pdf
 
 ## License
 
